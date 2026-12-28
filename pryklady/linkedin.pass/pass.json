@@ -1,0 +1,65 @@
+{
+ "formatVersion": 1,
+ "passTypeIdentifier": "__PASS_ID__",
+ "teamIdentifier": "__TEAM_ID__",
+ "serialNumber": "andriiko-linkedin-1",
+ "organizationName": "Andrew Amanδ",
+ "description": "Andrew Amanδ, LinkedIn",
+ "foregroundColor": "rgb(246, 236, 233)",
+ "backgroundColor": "rgb(18, 9, 16)",
+ "labelColor": "rgb(18, 185, 129)",
+ "barcodes": [
+  {
+   "format": "PKBarcodeFormatQR",
+   "message": "https://www.linkedin.com/in/andrew-amand/",
+   "messageEncoding": "iso-8859-1"
+  }
+ ],
+ "posterGeneric": {
+  "primaryFields": [
+   {
+    "key": "place",
+    "value": "LinkedIn"
+   }
+  ],
+  "footerFields": [
+   {
+    "key": "address",
+    "value": "linkedin.com/in/andrew-amand"
+   }
+  ],
+  "backFields": [
+   {
+    "key": "link",
+    "label": "LinkedIn",
+    "value": "https://www.linkedin.com/in/andrew-amand/"
+   },
+   {
+    "key": "about",
+    "label": "Andrew Amanδ",
+    "value": "temet nosce"
+   }
+  ]
+ },
+ "storeCard": {
+  "secondaryFields": [
+   {
+    "key": "place",
+    "label": "ANDREW AMANδ",
+    "value": "LinkedIn"
+   }
+  ],
+  "backFields": [
+   {
+    "key": "link",
+    "label": "LinkedIn",
+    "value": "https://www.linkedin.com/in/andrew-amand/"
+   },
+   {
+    "key": "about",
+    "label": "Andrew Amanδ",
+    "value": "temet nosce"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+# Ключі, сертифікати й підписані картки не потрапляють у репозиторій.
+# Keys, certificates and signed cards never go into the repository.
+*.key
+*.pem
+*.p12
+*.cer
+*.certSigningRequest
+*.pkpass
+kartky/*
+!kartky/README.md
+.DS_Store

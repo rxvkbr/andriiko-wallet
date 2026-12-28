@@ -1,0 +1,65 @@
+{
+ "formatVersion": 1,
+ "passTypeIdentifier": "__PASS_ID__",
+ "teamIdentifier": "__TEAM_ID__",
+ "serialNumber": "andriiko-github-1",
+ "organizationName": "Andrew Amanδ",
+ "description": "Andrew Amanδ, GitHub",
+ "foregroundColor": "rgb(246, 236, 233)",
+ "backgroundColor": "rgb(10, 16, 14)",
+ "labelColor": "rgb(207, 130, 188)",
+ "barcodes": [
+  {
+   "format": "PKBarcodeFormatQR",
+   "message": "https://github.com/rxvkbr",
+   "messageEncoding": "iso-8859-1"
+  }
+ ],
+ "posterGeneric": {
+  "primaryFields": [
+   {
+    "key": "place",
+    "value": "GitHub"
+   }
+  ],
+  "footerFields": [
+   {
+    "key": "address",
+    "value": "github.com/rxvkbr"
+   }
+  ],
+  "backFields": [
+   {
+    "key": "link",
+    "label": "GitHub",
+    "value": "https://github.com/rxvkbr"
+   },
+   {
+    "key": "about",
+    "label": "Andrew Amanδ",
+    "value": "temet nosce"
+   }
+  ]
+ },
+ "storeCard": {
+  "secondaryFields": [
+   {
+    "key": "place",
+    "label": "ANDREW AMANδ",
+    "value": "GitHub"
+   }
+  ],
+  "backFields": [
+   {
+    "key": "link",
+    "label": "GitHub",
+    "value": "https://github.com/rxvkbr"
+   },
+   {
+    "key": "about",
+    "label": "Andrew Amanδ",
+    "value": "temet nosce"
+   }
+  ]
+ }
+}
